@@ -1,0 +1,411 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-color: black;
+    color: white;
+}
+
+
+header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem 9%;
+    background-color: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 3rem;
+    color: #b74b4b;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+}
+
+nav a {
+    font-size: 1.8rem;
+    color: white;
+    margin-left: 4rem;
+    font-weight: 500;
+    transition: 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+nav a:hover,
+nav a.active {
+    color: #b74b4b;
+    border-bottom: 3px solid #b74b4b;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+    color: #b74b4b;
+    font-size: 2.8rem;
+    cursor: pointer;
+}
+
+.contact-section {
+    min-height: 100vh;
+    padding: 5rem 9% 7rem;
+}
+
+.contact-heading {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.contact-heading h1 {
+    font-size: 6rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.contact-heading h1 span,
+.map-section h2 span {
+    color: #b74b4b;
+}
+
+.contact-heading p {
+    font-size: 1.8rem;
+    color: white;
+    line-height: 1.6;
+}
+
+.contact-form {
+    max-width: 95rem;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2.2rem;
+}
+
+.form-fields {
+    border: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.2rem;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.input-box {
+    width: 100%;
+}
+
+.input-box input,
+.input-box select,
+.message-box textarea {
+    width: 100%;
+    padding: 2rem;
+    background: #161616;
+    border: 2px solid #333;
+    border-radius: 1.2rem;
+    color: white;
+    font-size: 1.8rem;
+    transition: 0.3s ease;
+}
+
+.input-box input,
+.input-box select {
+    height: 7.5rem;
+}
+
+.input-box input::placeholder,
+.message-box textarea::placeholder {
+    color: #bdbdbd;
+    opacity: 1;
+}
+
+.input-box select {
+    color: #bdbdbd;
+    cursor: pointer;
+}
+
+.input-box select option {
+    color: white;
+    background: #161616;
+}
+
+.input-box input:focus,
+.input-box select:focus,
+.message-box textarea:focus {
+    border-color: #b74b4b;
+    box-shadow: 0 0 10px rgba(183, 75, 75, 0.25);
+}
+
+.input-box input:valid,
+.input-box select:valid,
+.message-box textarea:valid {
+    border-color: #477b55;
+}
+
+.input-box input:invalid:not(:placeholder-shown),
+.input-box select:invalid,
+.message-box textarea:invalid:not(:placeholder-shown) {
+    border-color: #b74b4b;
+}
+
+/* Preferred contact method */
+.contact-preferences {
+    border: 1px solid #333;
+    border-radius: 1.2rem;
+    padding: 1.8rem 2rem;
+}
+
+.contact-preferences legend {
+    color: #b74b4b;
+    font-size: 1.6rem;
+    padding: 0 0.8rem;
+}
+
+.choice-row {
+    display: flex;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.choice-row label,
+.subscribe-option label {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: #ddd;
+    font-size: 1.6rem;
+    cursor: pointer;
+}
+
+.choice-row input,
+.subscribe-option input {
+    accent-color: #b74b4b;
+    width: 1.8rem;
+    height: 1.8rem;
+    cursor: pointer;
+}
+
+.subscribe-option {
+    padding: 0 0.5rem;
+}
+
+.message-box textarea {
+    min-height: 24rem;
+    resize: vertical;
+}
+
+.send-button {
+    align-self: center;
+    padding: 1.5rem 3.5rem;
+    background: transparent;
+    border: 2px solid #b74b4b;
+    border-radius: 4rem;
+    color: #b74b4b;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 0.3rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.send-button:hover {
+    background: #b74b4b;
+    color: black;
+    box-shadow: 0 0 20px #b74b4b;
+    transform: scale(1.05);
+}
+
+/* Google Map */
+.map-section {
+    padding: 2rem 9% 7rem;
+    text-align: center;
+}
+
+.map-section h2 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.map-section p {
+    font-size: 1.6rem;
+    color: #ccc;
+    margin-bottom: 2.5rem;
+}
+
+.map-container {
+    max-width: 95rem;
+    height: 35rem;
+    margin: 0 auto;
+    overflow: hidden;
+    border: 2px solid #333;
+    border-radius: 1.2rem;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Footer */
+.site-footer {
+    padding: 3.5rem 9%;
+    background-color: #080808;
+    text-align: center;
+    border-top: 1px solid #292929;
+}
+
+.footer-social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.footer-social-icons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 4rem;
+    height: 4rem;
+    border: 0.2rem solid #b74b4b;
+    border-radius: 50%;
+    color: #b74b4b;
+    font-size: 1.8rem;
+    transition: 0.3s ease;
+}
+
+.footer-social-icons a:hover {
+    color: black;
+    background-color: #b74b4b;
+    transform: scale(1.2) translateY(-4px);
+    box-shadow: 0 0 20px #b74b4b;
+}
+
+.site-footer p {
+    color: #ccc;
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+}
+
+.back-to-top {
+    display: inline-block;
+    color: #b74b4b;
+    font-size: 1.5rem;
+}
+
+.back-to-top:hover {
+    color: white;
+}
+
+/* Responsive layout */
+@media (max-width: 995px) {
+    .menu-icon {
+        display: block;
+    }
+
+    header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 40%;
+        padding: 1rem 2rem;
+        background-color: #161616;
+        border-left: 3px solid #b74b4b;
+        border-bottom: 3px solid #b74b4b;
+        border-bottom-left-radius: 2rem;
+    }
+
+    #menu-toggle:checked ~ nav {
+        display: block;
+    }
+
+    nav a {
+        display: block;
+        font-size: 2rem;
+        margin: 2rem 0;
+    }
+}
+
+@media (max-width: 650px) {
+    .contact-section {
+        padding: 4rem 5% 6rem;
+    }
+
+    .contact-heading h1 {
+        font-size: 4.5rem;
+    }
+
+    .contact-heading p {
+        font-size: 1.5rem;
+    }
+
+    .desktop-break {
+        display: none;
+    }
+
+    .form-fields {
+        grid-template-columns: 1fr;
+    }
+
+    .input-box input,
+    .input-box select,
+    .message-box textarea {
+        font-size: 1.5rem;
+    }
+
+    .message-box textarea {
+        min-height: 20rem;
+    }
+
+    .map-section {
+        padding: 2rem 5% 5rem;
+    }
+
+    .map-section h2 {
+        font-size: 3.5rem;
+    }
+
+    .map-container {
+        height: 28rem;
+    }
+}

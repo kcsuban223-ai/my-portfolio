@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="contact.css">
+    <title>Contact | Subannn</title>
+</head>
+<body id="top">
+
+    <header>
+        <a href="index_updated.html" class="logo">Subannn</a>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation">
+        <label for="menu-toggle" class="menu-icon" aria-hidden="true">
+            <i class="fa-solid fa-bars"></i>
+        </label>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <section class="contact-section">
+        <div class="contact-heading">
+            <h1>Contact <span>Me</span></h1>
+            <p>Got a question, an idea, or just want to say hello? Send me a message. I promise<br class="desktop-break">
+            my reply won't take as long as this assignment.</p>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+
+            <fieldset class="form-fields">
+                <legend class="sr-only">Your contact details</legend>
+
+                <div class="input-box">
+                    <label for="name" class="sr-only">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name"
+                           minlength="2" pattern="[A-Za-zÀ-ÿ .'-]{2,}" required>
+                </div>
+
+                <div class="input-box">
+                    <label for="email" class="sr-only">Your Email</label>
+                    <input type="email" id="email" name="email" placeholder="Your Email" required>
+                </div>
+
+                <div class="input-box">
+                    <label for="subject" class="sr-only">Subject</label>
+                    <select id="subject" name="subject" required>
+                        <option value="" disabled selected>Subject</option>
+                        <option value="general">General question</option>
+                        <option value="project">Project discussion</option>
+                        <option value="collaboration">Collaboration</option>
+                        <option value="feedback">Website feedback</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="input-box">
+                    <label for="phone" class="sr-only">Phone Number (optional)</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Phone Number (optional)"
+                           pattern="[0-9+() -]{7,20}" title="Enter a phone number using 7 to 20 digits or common phone symbols.">
+                </div>
+            </fieldset>
+
+            <fieldset class="contact-preferences">
+                <legend>Preferred contact method</legend>
+                <div class="choice-row">
+                    <label><input type="radio" name="contact-method" value="email" required> Email</label>
+                    <label><input type="radio" name="contact-method" value="phone"> Phone</label>
+                </div>
+            </fieldset>
+
+            <div class="subscribe-option">
+                <label for="subscribe">
+                    <input type="checkbox" id="subscribe" name="subscribe" value="yes">
+                    Subscribe to updates
+                </label>
+            </div>
+
+            <div class="message-box">
+                <label for="message" class="sr-only">Your Message</label>
+                <textarea id="message" name="message" placeholder="Your Message..." minlength="10" required></textarea>
+            </div>
+
+            <button type="submit" class="send-button">Send Message</button>
+        </form>
+    </section>
+
+    <section class="map-section">
+        <h2>Find <span>Me</span></h2>
+        <p>I'm based in Kathmandu, Nepal.</p>
+        <div class="map-container">
+            <iframe
+                src="https://www.google.com/maps?q=Kathmandu,Nepal&output=embed"
+                title="Map showing Kathmandu, Nepal"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-social-icons">
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com/kcsuban223-ai" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.instagram.com/suban_kc/?hl=en" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <p>&copy; 2026 Suban. All rights reserved.</p>
+        <a class="back-to-top" href="#top">Back to top &uarr;</a>
+    </footer>
+
+</body>
+</html>
